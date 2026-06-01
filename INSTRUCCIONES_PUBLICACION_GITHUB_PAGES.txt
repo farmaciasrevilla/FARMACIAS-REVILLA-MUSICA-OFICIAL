@@ -1,0 +1,23 @@
+INSTRUCCIONES PARA PUBLICAR EN GITHUB PAGES
+
+Carpeta preparada: Farmacias_Revilla_GitHub_Pages
+Repositorio sugerido: musica-farmacias-revilla
+Fuente de publicacion sugerida: main / root
+
+PASOS
+1. Entrar a GitHub con la cuenta institucional.
+2. Crear un repositorio publico llamado: musica-farmacias-revilla
+3. Subir todos los archivos de esta carpeta a la raiz del repositorio.
+4. Abrir el repositorio en GitHub.
+5. Entrar a Settings > Pages.
+6. En Build and deployment seleccionar: Deploy from a branch.
+7. Seleccionar Branch: main y Folder: /(root).
+8. Guardar.
+9. Abrir el enlace que aparezca en Pages bajo Visit site.
+
+FORMATO DE DIRECCION PUBLICA
+https://USUARIO-O-ORGANIZACION.github.io/musica-farmacias-revilla/
+
+Si la cuenta institucional u organizacion fuera farmaciasrevilla, la direccion esperada seria:
+https://farmaciasrevilla.github.io/musica-farmacias-revilla/
+

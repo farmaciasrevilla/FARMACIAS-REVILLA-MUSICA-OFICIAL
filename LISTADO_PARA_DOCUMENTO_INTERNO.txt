@@ -1,0 +1,16 @@
+LISTADO PARA DOCUMENTO INTERNO
+
+Reemplazar USUARIO-O-ORGANIZACION por el nombre real de la cuenta u organizacion de GitHub.
+
+Lista oficial para Farmacias Revilla original 1
+https://USUARIO-O-ORGANIZACION.github.io/musica-farmacias-revilla/lista-farmacias-revilla-original-1.html
+
+Lista oficial para Farmacias Revilla original 2
+https://USUARIO-O-ORGANIZACION.github.io/musica-farmacias-revilla/lista-farmacias-revilla-original-2.html
+
+Lista oficial para Farmacias Revilla original 3
+https://USUARIO-O-ORGANIZACION.github.io/musica-farmacias-revilla/lista-farmacias-revilla-original-3.html
+
+Pagina general con las tres listas
+https://USUARIO-O-ORGANIZACION.github.io/musica-farmacias-revilla/
+
