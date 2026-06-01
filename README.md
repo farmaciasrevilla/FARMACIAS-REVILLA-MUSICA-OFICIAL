@@ -1,6 +1,6 @@
-# Sitio estático institucional - Listas oficiales para Farmacias Revilla
+# Sitio  - Listas oficiales para Farmacias Revilla
 
-Este repositorio contiene el sitio estático para publicar en GitHub Pages las listas musicales oficiales de Farmacias Revilla.
+Este repositorio contiene el sitio  para publicar en GitHub Pages las listas musicales oficiales de Farmacias Revilla.
 
 ## Archivos principales
 
@@ -13,7 +13,8 @@ Este repositorio contiene el sitio estático para publicar en GitHub Pages las l
 
 ## Publicación recomendada
 
-1. Crear un repositorio público en GitHub llamado `musica-farmacias-revilla`.
+1. Crear un repositorio público en GitHub llamado `FARMACIAS-REVILLA-MUSICA-OFICIAL
+`.
 2. Subir todos los archivos de esta carpeta a la raíz del repositorio.
 3. Ir a Settings > Pages.
 4. En Build and deployment, seleccionar Deploy from a branch.
@@ -22,5 +23,6 @@ Este repositorio contiene el sitio estático para publicar en GitHub Pages las l
 
 La URL final tendrá este formato:
 
-`https://USUARIO-O-ORGANIZACION.github.io/musica-farmacias-revilla/`
+`https://farmaciasrevilla.github.io/FARMACIAS-REVILLA-MUSICA-OFICIAL
+/`
 
